@@ -1,0 +1,11 @@
+{
+  "name": "human-review-skills",
+  "version": "0.1.0",
+  "description": "Développer des features avec l'IA en gardant des MRs relisibles et un humain qui comprend vraiment le code : conception co-validée, commits atomiques, review IA, stack de MRs, guide de lecture et quiz de compréhension.",
+  "author": {
+    "name": "dounzi"
+  },
+  "repository": "https://github.com/dounzi/human-review-skills",
+  "license": "MIT",
+  "keywords": ["code-review", "merge-request", "stacked-diffs", "glab", "comprehension", "human-in-the-loop"]
+}

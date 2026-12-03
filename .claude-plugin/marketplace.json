@@ -1,0 +1,13 @@
+{
+  "name": "human-review-skills",
+  "owner": {
+    "name": "dounzi"
+  },
+  "plugins": [
+    {
+      "name": "human-review-skills",
+      "source": "./",
+      "description": "Pipeline dev IA → review IA → MRs relisibles → compréhension humaine vérifiée."
+    }
+  ]
+}
